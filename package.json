@@ -83,7 +83,7 @@
     "prettier": "3.5.3",
     "prettier-plugin-tailwindcss": "0.6.11",
     "typescript": "5.8.2",
-    "vite-node": "3.1.1",
+    "vite-node": "6.0.0",
     "vitest": "3.1.1",
     "vue-eslint-parser": "10.1.1",
     "vue-tsc": "2.2.8"
